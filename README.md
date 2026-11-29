@@ -70,4 +70,4 @@ fit residuals −0.66 to +0.76 ns. Red square: the separate fixed 5× inv_1 ring
 ## Licence
 The data and figures are released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-[![Made with Claude](https://img.shields.io/badge/Made%20with-Claude-D97757)](https://claude.ai)
+[![Made with Gen AI](https://img.shields.io/badge/Made%20with-Gen%20AI-4B5563)](https://github.com/mattvenn/ttgf0p2-vgaringosc-measurements)
